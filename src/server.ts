@@ -1,0 +1,22 @@
+import { createServer } from 'node:http';
+import { genSchema } from './schema';
+import { createYoga } from 'graphql-yoga';
+import plugins from './envelop';
+
+const yogaPort = 4000;
+
+(() => {
+  const schema = genSchema();
+  const yoga = createYoga({
+    schema,
+    plugins: plugins,
+    context: ({ request }) => ({
+      client: request.headers.get('client') ?? '',
+    }),
+  });
+  const server = createServer(yoga);
+
+  server.listen(yogaPort, () => {
+    console.log(`Server is listening at http://localhost:${yogaPort}/graphql`);
+  });
+})();

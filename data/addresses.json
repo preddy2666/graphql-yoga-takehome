@@ -1,0 +1,26 @@
+{
+  "jack": {
+    "street": "123 Street St.",
+    "city": "Sometown",
+    "zipcode": "43215",
+    "state": "OH"
+  },
+  "jill": {
+    "street": "234 Other St",
+    "city": "Townville",
+    "zipcode": "32145",
+    "state": "OH"
+  },
+  "john": {
+    "street": "12 Main St",
+    "city": "Dallas",
+    "zipcode": "75001",
+    "state": "Texas"
+  },
+  "peter": {
+    "street": "13 Main St",
+    "city": "Frisco",
+    "zipcode": "75021",
+    "state": "Texas"
+  }
+}
